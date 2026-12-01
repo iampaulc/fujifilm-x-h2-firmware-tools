@@ -1,0 +1,30 @@
+{
+  "model": "X-H2",
+  "slug": "x-h2",
+  "processor": "Unknown",
+  "file": "FWUP0028.DAT",
+  "version": "5.51",
+  "kind": 6,
+  "status": "READ-ONLY",
+  "sha256": "6f9d3d86e5a93ffc3666712e31c9bb83cb798bfaec581fa27fc5a21882546d58",
+  "streams": [
+    {
+      "file": "stream_00_0x300274.bin",
+      "offsetHex": "0x300274",
+      "wordBits": 64,
+      "baseHex": "0x1101000",
+      "entryHex": "0x14d8c7c",
+      "gzName": "stream_00_0x300274.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x840274.bin",
+      "offsetHex": "0x840274",
+      "wordBits": 64,
+      "baseHex": "0x29aa000",
+      "entryHex": "0x29eefa4",
+      "gzName": "stream_01_0x840274.c.gz",
+      "funcs": 1
+    }
+  ]
+}
